@@ -1,26 +1,163 @@
-# 🧠 Memory Match
-## About the Game
+# 🧠 Memory Match Game
 
-Welcome to Memory Match! It looks easy at glance, but this game quickly tests how well you can remember things.
+A memory card matching game built with **Python** and **Pygame**. The goal is to find all matching pairs of cards before the timer runs out.
 
-The goal is simple: find matching pairs of cards hidden on the board. Each card has one partner,. You can only see one card at a time. You need to remember where you saw each card and come back to it later. At the beginning, a small board with a few cards may feel manageable.. As the board grows bigger, it becomes harder to keep track of where everything is. Every flip counts. Every move must be planned.
+The game offers four different board sizes, each with its own difficulty level and time limit. Players can enter their names, compete for higher scores, and track their results through separate leaderboards.
 
-You can pick from four board sizes: 4×4, 6×6, 8×8 and 10×10. Each size has its time limit, so the bigger the board, the less time you get. That makes it tougher to win. The game tracks your progress. Keeps a scoreboard. You can check your results and see how you stack up against other players. Each board size has its leaderboard, so there’s a separate competition for every difficulty level.
+##  Features:
 
-Your main goal is to find all the matching pairs before the timer runs out.. If you want to do better, you’ll need to work faster and smarter. A higher score means you’re playing better. That’s what makes the game truly fun.
+- Four difficulty levels: 4×4, 6×6, 8×8, and 10×10.
+- Randomly shuffled cards in every new game.
+- Animated card flipping.
+- Countdown timer for each difficulty level.
+- Move counter and matched-pair tracker.
+- Player name input before starting a game.
+- Score calculation based on board difficulty and remaining time.
+- Separate leaderboards for each board size.
+- Automatic score saving using JSON.
+- Custom background and card designs.
 
-## 🎮 How to Play
+## 🖼️ Screenshots
+<div align="center">
+  <img src="assets/gameplay1.png" width="48%" />
+  <img src="assets/gameplay2.png" width="48%" />
+  <br>
+  <img src="assets/gameplay3.png" width="48%" />
+  <img src="assets/gameplay4.png" width="48%" />
+</div>
+## 📁 Project Structure
 
-When you launch the game, you'll first see the main menu. Choose your preferred board size, enter your player name, and start playing. All cards begin face down, and you can reveal them by clicking on them with your mouse. You can only flip two cards at a time.
+```text
+Memory_Game/
+│
+├── main.py
+├── card.py
+├── settings.py
+├── requirements.txt
+├──  game_bg.jpeg
+├── README.md
+│
+├── assets/
+│   ├── gameplay1.png
+│   ├── gameplay2.png
+│   ├── gameplay3.png
+│   ├── gameplay4.png
+│   └── cards/
+│       └── (optional card images)
+│
+└── scores.json  (generated automatically)
+```
 
-If the two cards match, they stay open. If they don't, they'll flip back after a short delay. Keep track of the cards you've already seen and try to remember their positions. The game ends when you find all the pairs or run out of time.
+### File Description
+
+| File / Folder | Description |
+|---|---|
+| `main.py` | Main game logic, menus, timer, score system, and leaderboard. |
+| `card.py` | Contains the Card class and handles card drawing, flipping, and animations. |
+| `settings.py` | Stores game settings, colors, dimensions, time limits, and card data. |
+| `requirements.txt` | Lists the Python packages required to run the game. |
+| `assets/` | Contains background and other game images. |
+| `assets/cards/` | Optional individual card images. |
+| `scores.json` | Stores player scores and leaderboard records. Created automatically. |
+
+## ⚙️ Requirements
+
+Before running the game, make sure you have:
+
+- Python 3 installed.
+- pip (Python package installer).
+- Pygame.
+
+## 🚀 Installation & Setup
+
+It is recommended to use a virtual environment (`venv`) to keep the project dependencies separate from other Python projects.
+
+### 1. Clone the repository
+
+```bash
+git clone YOUR_REPOSITORY_URL
+```
+
+Navigate to the project folder:
+
+```bash
+cd Memory_Game
+```
+
+### 2. Create a virtual environment
+
+```bash
+python -m venv venv
+```
+
+### 3. Activate the virtual environment
+
+**Windows (Command Prompt):**
+
+```bash
+venv\Scripts\activate
+```
+
+**Windows (PowerShell):**
+
+```powershell
+.\venv\Scripts\Activate.ps1
+```
+
+**Linux / macOS:**
+
+```bash
+source venv/bin/activate
+```
+
+### 4. Install dependencies
+
+```bash
+pip install -r requirements.txt
+```
+
+### 5. Run the game
+
+```bash
+python main.py
+```
+
+That's it! The game should now launch.
 
 ## 🏆 Scoring System
 
-Your score is based on two things: the difficulty level you choose and the time you have left when you finish the game. Larger boards have higher base scores, and finishing faster gives you additional points.
+The game uses a difficulty-based scoring system. Each board size has a different base score:
 
-Once you win, your score is automatically saved to the leaderboard. You can visit the scoreboard from the main menu and check the rankings for each board size separately. The higher your score, the higher your position. So, challenge yourself, try a harder level, and see if you can make it to the top!
+| Board Size | Base Score |
+|---|---:|
+| 4×4 | 100 |
+| 6×6 | 200 |
+| 8×8 | 300 |
+| 10×10 | 400 |
 
-## 🖼️ Gameplay
+An additional speed bonus is awarded based on the time remaining when the player completes the game.
 
-![Memory Match Gameplay](assets/gameplay.png)
+**Final Score = Base Score + (Remaining Time × 2)**
+
+Scores are saved automatically in `scores.json`. Each difficulty level has its own leaderboard, and players are ranked by their final score. If two players have the same score, the player with the shorter completion time ranks higher.
+
+## 🎮 How to Play
+
+1. Launch the game.
+2. Select a board size from the main menu.
+3. Enter your player name.
+4. Click on two cards to reveal them.
+5. Find matching pairs to keep them open.
+6. Match all pairs before the timer reaches zero.
+7. Check your score on the leaderboard!
+
+## 📝 Notes
+
+- The virtual environment must be activated before running the game if you installed Pygame inside it.
+- The `scores.json` file is generated automatically after the first successful game.
+- Keep the `assets` folder in the project directory so the game can load its images.
+- To exit the virtual environment, run:
+
+```bash
+deactivate
+```
