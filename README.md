@@ -1,20 +1,25 @@
 # 🧠 Memory Match
-
 ## About the Game
 
-Memory Match is a simple memory card game made with Python and Pygame. The idea is pretty straightforward: you have a board full of hidden cards, and your goal is to find all the matching pairs. It may sound easy at first, but it gets more challenging as the board gets bigger!
+Welcome to Memory Match! It looks easy at glance, but this game quickly tests how well you can remember things.
 
-The game offers four different difficulty levels: 4×4, 6×6, 8×8, and 10×10. Each level has its own time limit, so you need to pay attention, remember the cards you've already seen, and try to finish before time runs out.
+The goal is simple: find matching pairs of cards hidden on the board. Each card has one partner,. You can only see one card at a time. You need to remember where you saw each card and come back to it later. At the beginning, a small board with a few cards may feel manageable.. As the board grows bigger, it becomes harder to keep track of where everything is. Every flip counts. Every move must be planned.
 
-I built this project to practice Python and get more comfortable working with Pygame, game logic, event handling, and file handling. It also includes a scoreboard that saves players' scores, so you can keep track of your results and compete for a better position.
+You can pick from four board sizes: 4×4, 6×6, 8×8 and 10×10. Each size has its time limit, so the bigger the board, the less time you get. That makes it tougher to win. The game tracks your progress. Keeps a scoreboard. You can check your results and see how you stack up against other players. Each board size has its leaderboard, so there’s a separate competition for every difficulty level.
+
+Your main goal is to find all the matching pairs before the timer runs out.. If you want to do better, you’ll need to work faster and smarter. A higher score means you’re playing better. That’s what makes the game truly fun.
 
 ## 🎮 How to Play
 
-Choose a board size from the main menu and enter your name to start playing. All the cards are placed face down, and you can flip two cards at a time by clicking on them.
+When you launch the game, you'll first see the main menu. Choose your preferred board size, enter your player name, and start playing. All cards begin face down, and you can reveal them by clicking on them with your mouse. You can only flip two cards at a time.
 
-If the two cards match, they stay open. If they don't, they turn face down again after a short moment. Keep finding pairs until you've matched every card on the board. Just remember to watch the timer!
+If the two cards match, they stay open. If they don't, they'll flip back after a short delay. Keep track of the cards you've already seen and try to remember their positions. The game ends when you find all the pairs or run out of time.
 
-Your final score depends on the difficulty level and how much time you have left. You can check your ranking on the scoreboard, where each difficulty level has its own leaderboard. Try different levels, beat your previous score, and see how high you can climb!
+## 🏆 Scoring System
+
+Your score is based on two things: the difficulty level you choose and the time you have left when you finish the game. Larger boards have higher base scores, and finishing faster gives you additional points.
+
+Once you win, your score is automatically saved to the leaderboard. You can visit the scoreboard from the main menu and check the rankings for each board size separately. The higher your score, the higher your position. So, challenge yourself, try a harder level, and see if you can make it to the top!
 
 ## 🖼️ Gameplay
 
