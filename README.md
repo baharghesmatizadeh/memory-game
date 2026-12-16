@@ -25,6 +25,8 @@ The game offers four different board sizes, each with its own difficulty level a
   <img src="assets/gameplay3.png" width="48%" />
   <img src="assets/gameplay4.png" width="48%" />
 </div>
+
+
 ## 📁 Project Structure
 
 ```text
