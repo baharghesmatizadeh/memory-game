@@ -123,24 +123,25 @@ python main.py
 
 That's it! The game should now launch.
 
-## 🏆 Scoring System
 
-The game uses a difficulty-based scoring system. Each board size has a different base score:
+##  Scoring system
 
-| Board Size | Base Score |
+The game gives you points based on how hard the board's. Every board size starts you off with an amount:
+
+You will get extra points for finishing fast. The quicker you are, the more time is left on the clock.
+
+| Board Size | Starting Points |
 |---|---:|
-| 4×4 | 100 |
+|4×4 | 100 |
 | 6×6 | 200 |
 | 8×8 | 300 |
-| 10×10 | 400 |
+|10×10| 400 |
 
-An additional speed bonus is awarded based on the time remaining when the player completes the game.
+Final Score = base score + (Time Left × 2)
 
-**Final Score = Base Score + (Remaining Time × 2)**
+Your scores get stored on their own in scores.json. Every difficulty level keeps its own list of top players. People will be ranked by their final scores. If two players end up with the score, the one who finished faster takes the higher spot.
 
-Scores are saved automatically in `scores.json`. Each difficulty level has its own leaderboard, and players are ranked by their final score. If two players have the same score, the player with the shorter completion time ranks higher.
-
-## 🎮 How to Play
+##  How to Play
 
 1. Launch the game.
 2. Select a board size from the main menu.
@@ -150,13 +151,3 @@ Scores are saved automatically in `scores.json`. Each difficulty level has its o
 6. Match all pairs before the timer reaches zero.
 7. Check your score on the leaderboard!
 
-## 📝 Notes
-
-- The virtual environment must be activated before running the game if you installed Pygame inside it.
-- The `scores.json` file is generated automatically after the first successful game.
-- Keep the `assets` folder in the project directory so the game can load its images.
-- To exit the virtual environment, run:
-
-```bash
-deactivate
-```
