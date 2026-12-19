@@ -1,14 +1,12 @@
-# 🧠 Memory Match Game
+#  Memory Match Game
 
-A memory card matching game built with **Python** and **Pygame**. The goal is to find all matching pairs of cards before the timer runs out.
+This is a memory card matching game built with Python and Pygame. The goal of this memory card matching game is to find all matching pairs of cards before the timer runs out.
+The memory card matching game offers four board sizes, each with its own difficulty level and time limit. Players can enter their names, compete for scores and track their results through separate leaderboards.
 
-The game offers four different board sizes, each with its own difficulty level and time limit. Players can enter their names, compete for higher scores, and track their results through separate leaderboards.
-
-##  Features:
+## Features:
 
 - Four difficulty levels: 4×4, 6×6, 8×8, and 10×10.
 - Randomly shuffled cards in every new game.
-- Animated card flipping.
 - Countdown timer for each difficulty level.
 - Move counter and matched-pair tracker.
 - Player name input before starting a game.
@@ -27,7 +25,7 @@ The game offers four different board sizes, each with its own difficulty level a
 </div>
 
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 Memory_Game/
@@ -45,7 +43,6 @@ Memory_Game/
 │   ├── gameplay3.png
 │   ├── gameplay4.png
 │   └── cards/
-│       └── (optional card images)
 │
 └── scores.json  (generated automatically)
 ```
@@ -62,7 +59,7 @@ Memory_Game/
 | `assets/cards/` | Optional individual card images. |
 | `scores.json` | Stores player scores and leaderboard records. Created automatically. |
 
-## ⚙️ Requirements
+## Requirements
 
 Before running the game, make sure you have:
 
@@ -70,7 +67,7 @@ Before running the game, make sure you have:
 - pip (Python package installer).
 - Pygame.
 
-## 🚀 Installation & Setup
+## Installation & Setup
 
 It is recommended to use a virtual environment (`venv`) to keep the project dependencies separate from other Python projects.
 
